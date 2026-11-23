@@ -1063,5 +1063,318 @@
    }
   ],
   "id": "m2304451520"
+ },
+ {
+  "title": "Titans - B vs Thunder striker A",
+  "date": "21 Nov 2026",
+  "venue": "",
+  "result": "Thunder striker A won by 3 wickets",
+  "innings": [
+   {
+    "team": "Titans - B",
+    "score": "126/9 (20.0)",
+    "bat": [
+     [
+      "Bhoomit Patel",
+      8,
+      17,
+      0,
+      0,
+      1,
+      "b Yash Mevada"
+     ],
+     [
+      "Hardik Bhakhodiya Tcpl",
+      7,
+      9,
+      1,
+      0,
+      1,
+      "c Yug joshi b Rahul Chauhan"
+     ],
+     [
+      "Yash Suthar",
+      8,
+      7,
+      1,
+      0,
+      1,
+      "c Yash Mevada b Yug joshi"
+     ],
+     [
+      "Dharmesh Chauhan",
+      2,
+      5,
+      0,
+      0,
+      1,
+      "c Yash Mevada b Haard Dholakiya"
+     ],
+     [
+      "Ankit Vora",
+      75,
+      56,
+      8,
+      3,
+      1,
+      "c Deep Lakkad b Yash Mevada"
+     ],
+     [
+      "Rajesh Satvara",
+      2,
+      4,
+      0,
+      0,
+      1,
+      "c Meet Mori b Jigar Panchal"
+     ],
+     [
+      "Parth Patel",
+      5,
+      10,
+      0,
+      0,
+      1,
+      "run out Meet Mori"
+     ],
+     [
+      "Jha Shashwat",
+      1,
+      2,
+      0,
+      0,
+      1,
+      "c Deep Lakkad b Yug joshi"
+     ],
+     [
+      "Shreyash Zala",
+      0,
+      5,
+      0,
+      0,
+      1,
+      "c Deep Lakkad b Yug joshi"
+     ],
+     [
+      "Bhavesh Rathod",
+      1,
+      6,
+      0,
+      0,
+      0,
+      "not out"
+     ],
+     [
+      "Deep Dharasandiya",
+      3,
+      3,
+      0,
+      0,
+      0,
+      "not out"
+     ]
+    ],
+    "bowl": [
+     [
+      "Rahul Chauhan",
+      "3",
+      16,
+      1,
+      9,
+      2,
+      1
+     ],
+     [
+      "Yash Mevada",
+      "3",
+      6,
+      2,
+      15,
+      0,
+      0
+     ],
+     [
+      "Yug joshi",
+      "4",
+      26,
+      3,
+      13,
+      1,
+      2
+     ],
+     [
+      "Haard Dholakiya",
+      "4",
+      23,
+      1,
+      12,
+      2,
+      0
+     ],
+     [
+      "Jigar Panchal",
+      "4",
+      32,
+      1,
+      11,
+      0,
+      1
+     ],
+     [
+      "Vishwaraj sinh",
+      "1",
+      9,
+      0,
+      3,
+      1,
+      0
+     ],
+     [
+      "Deep Lakkad",
+      "1",
+      13,
+      0,
+      2,
+      3,
+      0
+     ]
+    ]
+   },
+   {
+    "team": "Thunder striker A",
+    "score": "127/7 (18.3)",
+    "bat": [
+     [
+      "Mehul Jadav",
+      11,
+      17,
+      1,
+      0,
+      1,
+      "c Bhoomit Patel b Dharmesh Chauhan"
+     ],
+     [
+      "Deep Lakkad",
+      0,
+      2,
+      0,
+      0,
+      1,
+      "c&b Ankit Vora"
+     ],
+     [
+      "Meet Mori",
+      4,
+      6,
+      0,
+      0,
+      1,
+      "c Parth Patel b Dharmesh Chauhan"
+     ],
+     [
+      "Yug joshi",
+      30,
+      24,
+      2,
+      1,
+      1,
+      "c Ankit Vora b Shreyash Zala"
+     ],
+     [
+      "Jigar Panchal",
+      41,
+      37,
+      4,
+      0,
+      0,
+      "not out"
+     ],
+     [
+      "Harsh",
+      3,
+      7,
+      0,
+      0,
+      1,
+      "c Ankit Vora b Shreyash Zala"
+     ],
+     [
+      "Shyam Thakor",
+      7,
+      10,
+      1,
+      0,
+      1,
+      "b Yash Suthar"
+     ],
+     [
+      "Rahul Chauhan",
+      10,
+      7,
+      2,
+      0,
+      1,
+      "c Shreyash Zala b Dharmesh Chauhan"
+     ],
+     [
+      "Yash Mevada",
+      4,
+      2,
+      1,
+      0,
+      0,
+      "not out"
+     ]
+    ],
+    "bowl": [
+     [
+      "Ankit Vora",
+      "6",
+      36,
+      1,
+      15,
+      4,
+      0
+     ],
+     [
+      "Dharmesh Chauhan",
+      "4.3",
+      27,
+      3,
+      11,
+      0,
+      0
+     ],
+     [
+      "Bhoomit Patel",
+      "2",
+      23,
+      0,
+      3,
+      3,
+      0
+     ],
+     [
+      "Yash Suthar",
+      "3",
+      26,
+      1,
+      7,
+      3,
+      1
+     ],
+     [
+      "Shreyash Zala",
+      "3",
+      15,
+      2,
+      8,
+      2,
+      0
+     ]
+    ]
+   }
+  ],
+  "id": "m3532072402"
  }
 ]
