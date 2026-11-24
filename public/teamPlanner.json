@@ -1,0 +1,1123 @@
+[
+ {
+  "title": "Titans vs Power Hitters",
+  "date": "9 Nov 2024",
+  "venue": "South Bopal, Ahmedabad",
+  "result": "Power Hitters won by 8 wickets",
+  "innings": [
+   {
+    "team": "Titans",
+    "raw": "Tatva Titans",
+    "score": "113/7 (14.0)",
+    "bat": [
+     [
+      "Devansh Bansal",
+      17,
+      9,
+      4,
+      0,
+      1,
+      "c Rathod Rushikesh b MER GOPAL NITINBHAI"
+     ],
+     [
+      "Gunjan Bhavsar",
+      4,
+      8,
+      1,
+      0,
+      1,
+      "c Ankit R Vasoya b Rathod Rushikesh"
+     ],
+     [
+      "Harshal Satapara",
+      0,
+      3,
+      0,
+      0,
+      1,
+      "c Ankit R Vasoya b Rohit Lalwani"
+     ],
+     [
+      "Ankit Vora",
+      66,
+      35,
+      7,
+      3,
+      0,
+      "not out"
+     ],
+     [
+      "Rajesh Satvara",
+      5,
+      6,
+      0,
+      0,
+      1,
+      "c Rathod Rushikesh b MER GOPAL NITINBHAI"
+     ],
+     [
+      "Pujit Somaiya",
+      2,
+      6,
+      0,
+      0,
+      1,
+      "c Nikhil Shah b Pratik Balochiya"
+     ],
+     [
+      "Shivam Purohit",
+      0,
+      1,
+      0,
+      0,
+      1,
+      "b Pratik Balochiya"
+     ],
+     [
+      "Ruchish Parikh",
+      8,
+      15,
+      0,
+      0,
+      1,
+      "c Ankit R Vasoya b Vishwesh Chotaliya"
+     ],
+     [
+      "Dushyant Gadhiya",
+      0,
+      2,
+      0,
+      0,
+      0,
+      "not out"
+     ]
+    ],
+    "bowl": [
+     [
+      "Rathod Rushikesh",
+      "3",
+      18,
+      1,
+      12,
+      0,
+      0
+     ],
+     [
+      "Mer Gopal Nitinbhai",
+      "2",
+      16,
+      2,
+      7,
+      0,
+      0
+     ],
+     [
+      "Rohit Lalwani",
+      "3",
+      19,
+      1,
+      8,
+      2,
+      0
+     ],
+     [
+      "Vishwesh Chotaliya",
+      "2",
+      13,
+      1,
+      5,
+      0,
+      0
+     ],
+     [
+      "Pratik Balochiya",
+      "2",
+      8,
+      2,
+      8,
+      3,
+      0
+     ],
+     [
+      "Nikhil Shah",
+      "1",
+      20,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "Ankit R Vasoya",
+      "1",
+      18,
+      0,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "team": "Power Hitters",
+    "score": "116/2 (7.3)",
+    "bat": [
+     [
+      "Rathod Rushikesh",
+      78,
+      32,
+      12,
+      4,
+      1,
+      "c Dushyant Gadhiya b Ruchish Parikh"
+     ],
+     [
+      "Sanjay Makwana",
+      5,
+      4,
+      1,
+      0,
+      1,
+      "b Devansh Bansal"
+     ],
+     [
+      "Ankit R Vasoya",
+      27,
+      11,
+      4,
+      1,
+      0,
+      "not out"
+     ],
+     [
+      "Nikhil Shah",
+      0,
+      0,
+      0,
+      0,
+      0,
+      "not out"
+     ]
+    ],
+    "bowl": [
+     [
+      "Ruchish Parikh",
+      "2",
+      29,
+      1,
+      3,
+      0,
+      0
+     ],
+     [
+      "Dushyant Gadhiya",
+      "1",
+      12,
+      0,
+      3,
+      0,
+      0
+     ],
+     [
+      "Devansh Bansal",
+      "2",
+      24,
+      1,
+      5,
+      3,
+      1
+     ],
+     [
+      "Ankit Vora",
+      "1.3",
+      31,
+      0,
+      3,
+      0,
+      1
+     ],
+     [
+      "Pujit Somaiya",
+      "1",
+      20,
+      0,
+      1,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "id": "m821997818"
+ },
+ {
+  "title": "Titans vs Power Hitters",
+  "date": "23 Nov 2024",
+  "venue": "GMDC Cricket Ground, Ahmedabad",
+  "result": "Power Hitters won by 8 wickets",
+  "innings": [
+   {
+    "team": "Titans",
+    "raw": "Tatva Titans",
+    "score": "68/12 (10.3)",
+    "bat": [
+     [
+      "Ankit Vora",
+      19,
+      10,
+      1,
+      2,
+      1,
+      "b Rathod Rushikesh"
+     ],
+     [
+      "Deep Sheth",
+      0,
+      2,
+      0,
+      0,
+      1,
+      "c Ankit R Vasoya b Hemant S Patel"
+     ],
+     [
+      "Akshay Pandharpatte",
+      1,
+      2,
+      0,
+      0,
+      1,
+      "run out Pratik Balochiya / Ankit R Vasoya"
+     ],
+     [
+      "Devansh Bansal",
+      0,
+      1,
+      0,
+      0,
+      1,
+      "c Ankit R Vasoya b Hemant S Patel"
+     ],
+     [
+      "Mehul Patel",
+      29,
+      22,
+      2,
+      2,
+      1,
+      "c Ankit R Vasoya b Pratik Balochiya"
+     ],
+     [
+      "Hardik Bhakhodiya Tcpl",
+      0,
+      1,
+      0,
+      0,
+      1,
+      "b Rathod Rushikesh"
+     ],
+     [
+      "Gunjan Bhavsar",
+      0,
+      4,
+      0,
+      0,
+      1,
+      "c Ankit R Vasoya b Hemant S Patel"
+     ],
+     [
+      "Rajesh Satvara",
+      3,
+      3,
+      0,
+      0,
+      1,
+      "b Pratik Balochiya"
+     ],
+     [
+      "Harshal Satapara",
+      0,
+      1,
+      0,
+      0,
+      1,
+      "b Pratik Balochiya"
+     ],
+     [
+      "Vrushank Dhamecha",
+      0,
+      2,
+      0,
+      0,
+      1,
+      "c Ankit R Vasoya b Pratik Balochiya"
+     ],
+     [
+      "Parth Patel",
+      4,
+      7,
+      0,
+      0,
+      1,
+      "b Pratik Balochiya"
+     ],
+     [
+      "Vishal Rathod",
+      0,
+      2,
+      0,
+      0,
+      1,
+      "c Ankit R Vasoya b Hemant S Patel"
+     ],
+     [
+      "Dushyant Gadhiya",
+      0,
+      8,
+      0,
+      0,
+      0,
+      "not out"
+     ]
+    ],
+    "bowl": [
+     [
+      "Rathod Rushikesh",
+      "3",
+      22,
+      2,
+      11,
+      1,
+      1
+     ],
+     [
+      "Hemant S Patel",
+      "3",
+      9,
+      4,
+      13,
+      2,
+      0
+     ],
+     [
+      "Pratik Balochiya",
+      "2.3",
+      10,
+      5,
+      9,
+      1,
+      0
+     ],
+     [
+      "Dharmvijay Patel",
+      "1",
+      16,
+      0,
+      2,
+      1,
+      0
+     ],
+     [
+      "Amit Mehta",
+      "1",
+      9,
+      0,
+      5,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "team": "Power Hitters",
+    "score": "69/2 (6.4)",
+    "bat": [
+     [
+      "Rathod Rushikesh",
+      17,
+      14,
+      1,
+      1,
+      1,
+      "b Devansh Bansal"
+     ],
+     [
+      "Hemant S Patel",
+      22,
+      15,
+      4,
+      0,
+      1,
+      "c Deep Sheth b Devansh Bansal"
+     ],
+     [
+      "Ankit R Vasoya",
+      19,
+      8,
+      1,
+      2,
+      0,
+      "not out"
+     ],
+     [
+      "Pratik Balochiya",
+      5,
+      4,
+      1,
+      0,
+      0,
+      "not out"
+     ]
+    ],
+    "bowl": [
+     [
+      "Akshay Pandharpatte",
+      "0.4",
+      11,
+      0,
+      2,
+      0,
+      1
+     ],
+     [
+      "Ankit Vora",
+      "2",
+      26,
+      0,
+      2,
+      1,
+      0
+     ],
+     [
+      "Devansh Bansal",
+      "3",
+      24,
+      2,
+      8,
+      2,
+      0
+     ],
+     [
+      "Dushyant Gadhiya",
+      "1",
+      7,
+      0,
+      3,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "id": "m429285301"
+ },
+ {
+  "title": "Titans vs Power Hitters",
+  "date": "29 Nov 2025",
+  "venue": "Mahesh Cricket Ground, Ahmedabad",
+  "result": "Power Hitters won by 4 wickets",
+  "innings": [
+   {
+    "team": "Titans",
+    "raw": "Tatva Titans",
+    "score": "152/8 (16.0)",
+    "bat": [
+     [
+      "Ruchish Parikh",
+      13,
+      9,
+      1,
+      1,
+      1,
+      "b Hemant S Patel"
+     ],
+     [
+      "Gunjan Bhavsar",
+      44,
+      24,
+      9,
+      0,
+      1,
+      "run out Rathod Rushikesh / Navdeep Vala"
+     ],
+     [
+      "Hardik Bhakhodiya Tcpl",
+      16,
+      20,
+      2,
+      0,
+      1,
+      "c Shreyash Zala b Navdeep Vala"
+     ],
+     [
+      "Rajesh Satvara",
+      33,
+      18,
+      4,
+      1,
+      0,
+      "retired hurt"
+     ],
+     [
+      "Ankit Vora",
+      9,
+      6,
+      0,
+      1,
+      1,
+      "run out Pratik Balochiya"
+     ],
+     [
+      "Vijay Chudasama",
+      11,
+      8,
+      1,
+      0,
+      1,
+      "c Rathod Rushikesh b Pratik Balochiya"
+     ],
+     [
+      "Mehul Patel",
+      11,
+      6,
+      0,
+      1,
+      1,
+      "c Shreyash Zala b Ankit R Vasoya"
+     ],
+     [
+      "Dharmesh Chauhan",
+      1,
+      2,
+      0,
+      0,
+      1,
+      "c Pratik Balochiya b Ankit R Vasoya"
+     ],
+     [
+      "Parth Patel",
+      1,
+      2,
+      0,
+      0,
+      1,
+      "b Ankit R Vasoya"
+     ],
+     [
+      "Dushyant Gadhiya",
+      1,
+      1,
+      0,
+      0,
+      0,
+      "not out"
+     ]
+    ],
+    "bowl": [
+     [
+      "Pratik Balochiya",
+      "4",
+      41,
+      1,
+      10,
+      1,
+      0
+     ],
+     [
+      "Hemant S Patel",
+      "3",
+      33,
+      1,
+      6,
+      4,
+      0
+     ],
+     [
+      "Navdeep Vala",
+      "3",
+      29,
+      1,
+      10,
+      3,
+      0
+     ],
+     [
+      "Ankit R Vasoya",
+      "3",
+      27,
+      3,
+      7,
+      1,
+      0
+     ],
+     [
+      "Kevin Ghadiya",
+      "1",
+      12,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      "Jemish Ruparel",
+      "1",
+      4,
+      0,
+      3,
+      1,
+      0
+     ],
+     [
+      "Rathod Rushikesh",
+      "1",
+      5,
+      0,
+      2,
+      1,
+      0
+     ]
+    ]
+   },
+   {
+    "team": "Power Hitters",
+    "score": "153/6 (15.5)",
+    "bat": [
+     [
+      "Navdeep Vala",
+      31,
+      23,
+      2,
+      2,
+      1,
+      "c Vijay Chudasama b Ruchish Parikh"
+     ],
+     [
+      "Shreyash Zala",
+      11,
+      9,
+      2,
+      0,
+      1,
+      "c Ankit Vora b Dushyant Gadhiya"
+     ],
+     [
+      "Rathod Rushikesh",
+      65,
+      34,
+      7,
+      4,
+      1,
+      "c Rajesh Satvara b Ruchish Parikh"
+     ],
+     [
+      "Ankit R Vasoya",
+      10,
+      7,
+      2,
+      0,
+      1,
+      "c Parth Patel b Hardik Bhakhodiya Tcpl"
+     ],
+     [
+      "Pratik Balochiya",
+      1,
+      3,
+      0,
+      0,
+      1,
+      "b Vijay Chudasama"
+     ],
+     [
+      "Hemant S Patel",
+      5,
+      4,
+      1,
+      0,
+      1,
+      "b Ankit Vora"
+     ],
+     [
+      "Kevin Ghadiya",
+      16,
+      11,
+      2,
+      0,
+      0,
+      "not out"
+     ],
+     [
+      "Ankit Desai",
+      10,
+      5,
+      1,
+      0,
+      0,
+      "not out"
+     ]
+    ],
+    "bowl": [
+     [
+      "Dushyant Gadhiya",
+      "3.5",
+      27,
+      1,
+      10,
+      2,
+      0
+     ],
+     [
+      "Ankit Vora",
+      "4",
+      42,
+      1,
+      9,
+      1,
+      0
+     ],
+     [
+      "Ruchish Parikh",
+      "3",
+      33,
+      2,
+      4,
+      0,
+      0
+     ],
+     [
+      "Dharmesh Chauhan",
+      "1",
+      10,
+      0,
+      2,
+      0,
+      0
+     ],
+     [
+      "Vijay Chudasama",
+      "3",
+      25,
+      1,
+      9,
+      0,
+      0
+     ],
+     [
+      "Hardik Bhakhodiya Tcpl",
+      "1",
+      16,
+      1,
+      2,
+      0,
+      1
+     ]
+    ]
+   }
+  ],
+  "id": "m2665453717"
+ },
+ {
+  "title": "Power Hitters vs Titans",
+  "date": "10 Jan 2026",
+  "venue": "AES Sports Complex, Ahmedabad",
+  "result": "Power Hitters won by 47 runs",
+  "innings": [
+   {
+    "team": "Power Hitters",
+    "score": "116/7 (14.0)",
+    "bat": [
+     [
+      "Navdeep Vala",
+      63,
+      40,
+      6,
+      3,
+      1,
+      "b Devansh Bansal"
+     ],
+     [
+      "Mehul Patel",
+      5,
+      11,
+      0,
+      0,
+      1,
+      "c Devansh Bansal b Dushyant Gadhiya"
+     ],
+     [
+      "Ankit R Vasoya",
+      0,
+      1,
+      0,
+      0,
+      1,
+      "b Dushyant Gadhiya"
+     ],
+     [
+      "Rathod Rushikesh",
+      34,
+      20,
+      3,
+      2,
+      1,
+      "c Dharmesh Chauhan b Devansh Bansal"
+     ],
+     [
+      "Pratik Balochiya",
+      1,
+      2,
+      0,
+      0,
+      1,
+      "c Ankit Vora b Dushyant Gadhiya"
+     ],
+     [
+      "Hemant S Patel",
+      0,
+      2,
+      0,
+      0,
+      1,
+      "b Dushyant Gadhiya"
+     ],
+     [
+      "Rohit Lalwani",
+      4,
+      6,
+      0,
+      0,
+      0,
+      "not out"
+     ],
+     [
+      "Kevin Ghadiya",
+      0,
+      3,
+      0,
+      0,
+      1,
+      "c Ankit Vora b Devansh Bansal"
+     ]
+    ],
+    "bowl": [
+     [
+      "Dushyant Gadhiya",
+      "4",
+      17,
+      4,
+      14,
+      1,
+      0
+     ],
+     [
+      "Ankit Vora",
+      "4",
+      18,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      "Sakib",
+      "1",
+      7,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      "Devansh Bansal",
+      "3",
+      44,
+      3,
+      8,
+      1,
+      0
+     ],
+     [
+      "Vijay Chudasama",
+      "1",
+      16,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      "Dharmesh Chauhan",
+      "1",
+      13,
+      0,
+      1,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "team": "Titans",
+    "raw": "Tatva Titans",
+    "score": "69/9 (14.0)",
+    "bat": [
+     [
+      "Ankit Vora",
+      13,
+      14,
+      2,
+      0,
+      1,
+      "run out Rathod Rushikesh / Rohit Lalwani"
+     ],
+     [
+      "Vijay Chudasama",
+      0,
+      3,
+      0,
+      0,
+      1,
+      "c Pratik Balochiya b Hemant S Patel"
+     ],
+     [
+      "Dharmesh Chauhan",
+      5,
+      17,
+      0,
+      0,
+      1,
+      "c Shreyash Zala b Pratik Balochiya"
+     ],
+     [
+      "Ruchish Parikh",
+      5,
+      4,
+      1,
+      0,
+      1,
+      "c Shreyash Zala b Pratik Balochiya"
+     ],
+     [
+      "Devansh Bansal",
+      8,
+      9,
+      0,
+      0,
+      1,
+      "c Kevin Ghadiya b Rohit Lalwani"
+     ],
+     [
+      "Rajesh Satvara",
+      15,
+      21,
+      1,
+      0,
+      1,
+      "b Rathod Rushikesh"
+     ],
+     [
+      "Gunjan Bhavsar",
+      1,
+      2,
+      0,
+      0,
+      1,
+      "b Rohit Lalwani"
+     ],
+     [
+      "Mehul Patel",
+      7,
+      4,
+      0,
+      1,
+      1,
+      "c Shreyash Zala b Rathod Rushikesh"
+     ],
+     [
+      "Hardik Bhakhodiya Tcpl",
+      3,
+      3,
+      0,
+      0,
+      1,
+      "run out Ankit R Vasoya / Shreyash Zala"
+     ],
+     [
+      "Dushyant Gadhiya",
+      5,
+      6,
+      1,
+      0,
+      0,
+      "not out"
+     ],
+     [
+      "Sakib",
+      0,
+      1,
+      0,
+      0,
+      0,
+      "not out"
+     ]
+    ],
+    "bowl": [
+     [
+      "Rathod Rushikesh",
+      "4",
+      10,
+      2,
+      18,
+      0,
+      0
+     ],
+     [
+      "Hemant S Patel",
+      "3",
+      18,
+      1,
+      8,
+      1,
+      0
+     ],
+     [
+      "Rohit Lalwani",
+      "3",
+      15,
+      2,
+      9,
+      0,
+      0
+     ],
+     [
+      "Pratik Balochiya",
+      "2",
+      13,
+      2,
+      5,
+      2,
+      0
+     ],
+     [
+      "Sumant Sukhanandee",
+      "1",
+      7,
+      0,
+      3,
+      1,
+      0
+     ],
+     [
+      "Mehul Patel",
+      "1",
+      3,
+      0,
+      4,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "id": "m897904319"
+ }
+]

@@ -1,9 +1,22 @@
 import { useMemo, useState } from "react";
 import { opponents, planMatch } from "../lib/planner";
+import { usePlannerMatches } from "../lib/plannerStore";
+import CaptainGate from "./CaptainGate.jsx";
+import UploadBox, { downloadJson } from "./UploadBox.jsx";
 
 const num = { width: 64, padding: "8px 10px", borderRadius: 10, border: "1px solid var(--bd)", background: "var(--soft)", color: "var(--tx)", font: "inherit" };
 
-export default function Planner({ matches }) {
+// Captain-only section. It uses its own scoreboards (teamPlanner.json), not the Matches data.
+export default function Planner() {
+  return (
+    <CaptainGate title="Captains only" text="Enter the captain password to open the match planner.">
+      {(lock) => <PlannerBody lock={lock} />}
+    </CaptainGate>
+  );
+}
+
+function PlannerBody({ lock }) {
+  const { matches, add, del } = usePlannerMatches();
   const opps = useMemo(() => opponents(matches), [matches]);
   const [opp, setOpp] = useState("");
   const [view, setView] = useState("mine"); // "mine" = my playing 15, "opp" = opponent's playing 15
@@ -19,15 +32,34 @@ export default function Planner({ matches }) {
     [matches, oppName, view, overs, cap, exclude]
   );
 
+  const dataCard = (
+    <div className="c" style={{ marginTop: 12 }}>
+      <div className="pt">Planner scoreboards<small>Used only by the planner · separate from the Matches data</small></div>
+      <UploadBox onAdd={add} />
+      {matches.map((m) => (
+        <div className="mr" key={m.id}>
+          <span>{m.title}<br /><small style={{ color: "var(--mu)" }}>{m.date || ""} · {m.result || ""}</small></span>
+          <button className="btn o" style={{ padding: "6px 14px", fontSize: 15 }} onClick={() => window.confirm("Delete this scoreboard?") && del(m.id)}>Delete</button>
+        </div>
+      ))}
+      <p style={{ marginTop: 14 }}>
+        <button className="btn o" onClick={() => downloadJson(matches, "teamPlanner.json")}>⬇ Download teamPlanner.json</button>{" "}
+        <button className="btn o" onClick={lock}>Lock again</button>
+      </p>
+      <small style={{ color: "var(--mu)" }}>To share with everyone, replace public/teamPlanner.json in your repo with the downloaded file and commit.</small>
+    </div>
+  );
+
   if (!plan)
     return (
-      <div className="c lock">
-        <div style={{ fontSize: 42 }}>🧠</div>
-        <h2 style={{ fontSize: 30, margin: "4px 0" }}>No opponent yet</h2>
-        <p style={{ color: "var(--mu)" }}>
-          Upload up to 5 past scoreboards against the team you are about to play (Upload tab), then come back here.
-        </p>
-      </div>
+      <>
+        <div className="c lock">
+          <div style={{ fontSize: 42 }}>🧠</div>
+          <h2 style={{ fontSize: 30, margin: "4px 0" }}>No opponent yet</h2>
+          <p style={{ color: "var(--mu)" }}>Upload up to 5 past scoreboards against the team you are about to play, below.</p>
+        </div>
+        {dataCard}
+      </>
     );
 
   const toggle = (n) =>
@@ -142,6 +174,7 @@ export default function Planner({ matches }) {
           {!plan.threats.length && <small style={{ color: "var(--mu)" }}>No data yet</small>}
         </div>
       </div>
+      {dataCard}
     </>
   );
 }

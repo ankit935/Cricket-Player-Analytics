@@ -117,10 +117,10 @@ export default function App() {
           {tab === "lead" && <Leaders cats={stats.cats} onPick={onPick} />}
           {tab === "pl" && <PlayerDash stats={stats} matches={matches} team={sel} cur={cur} onPick={setCur} />}
           {tab === "sq" && <Squad players={stats.players} sel={squad} onToggle={onToggle} />}
-          {tab === "pp" && <Planner matches={matches} />}
+          {tab === "pp" && <Planner />}
           {tab === "bo" && <BattingOrder players={stats.players} squad={squad} />}
           {tab === "mt" && <Scorecards matches={matches} players={stats.players} team={sel} />}
-          {tab === "up" && <Upload matches={matches} onAdd={onAdd} onDelete={onDelete} toast={toast} />}
+          {tab === "up" && <Upload matches={matches} onAdd={onAdd} onDelete={onDelete} />}
         </main>
         <p className="note">
           Strike rotation = (runs − boundary runs) ÷ (balls faced − 4s − 6s). The scorecard doesn’t list singles, so this is an estimate.
