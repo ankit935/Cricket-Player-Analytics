@@ -3,6 +3,7 @@ const TABS = [
   ["pl", "👤", "Players"],
   ["sq", "✅", "Squad 15"],
   ["bo", "🏏", "Batting"],
+  ["pp", "🧠", "Planner"],
   ["mt", "📑", "Scorecards"],
   ["up", "🔒", "Upload"],
 ];

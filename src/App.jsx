@@ -6,6 +6,7 @@ import PlayerDash from "./components/PlayerDash.jsx";
 import Squad from "./components/Squad.jsx";
 import Scorecards from "./components/Scorecards.jsx";
 import BattingOrder from "./components/BattingOrder.jsx";
+import Planner from "./components/Planner.jsx";
 import Upload from "./components/Upload.jsx";
 import { computeStats } from "./lib/stats";
 
@@ -14,6 +15,7 @@ const TITLES = {
   pl: "Player Dashboard",
   sq: "Pick your 15",
   bo: "Batting order",
+  pp: "Match planner",
   mt: "Match scorecards",
   up: "Upload scorecards",
 };
@@ -48,7 +50,9 @@ export default function App() {
 
   const matches = useMemo(() => {
     const seen = new Set();
-    return [...repo, ...local].filter((m) => (seen.has(m.id) ? false : seen.add(m.id)));
+    return [...repo, ...local]
+      .filter((m) => (seen.has(m.id) ? false : seen.add(m.id)))
+      .sort((a, b) => (Date.parse(a.date) || 0) - (Date.parse(b.date) || 0)); // oldest first
   }, [repo, local]);
 
   // keeps the latest list available inside async upload loops
@@ -113,6 +117,7 @@ export default function App() {
           {tab === "lead" && <Leaders cats={stats.cats} onPick={onPick} />}
           {tab === "pl" && <PlayerDash stats={stats} matches={matches} team={sel} cur={cur} onPick={setCur} />}
           {tab === "sq" && <Squad players={stats.players} sel={squad} onToggle={onToggle} />}
+          {tab === "pp" && <Planner matches={matches} />}
           {tab === "bo" && <BattingOrder players={stats.players} squad={squad} />}
           {tab === "mt" && <Scorecards matches={matches} players={stats.players} team={sel} />}
           {tab === "up" && <Upload matches={matches} onAdd={onAdd} onDelete={onDelete} toast={toast} />}
