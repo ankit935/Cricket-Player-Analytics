@@ -1376,5 +1376,372 @@
    }
   ],
   "id": "m3532072402"
+ },
+ {
+  "title": "Titans - B vs Power Hitters",
+  "date": "28 Nov 2026",
+  "venue": "",
+  "result": "Titans - B won by 9 runs",
+  "innings": [
+   {
+    "team": "Titans - B",
+    "score": "195/9 (20.0)",
+    "bat": [
+     [
+      "Devansh Bansal",
+      6,
+      8,
+      0,
+      0,
+      1,
+      "c Jemish Ruparel b Jenish Sakhiya"
+     ],
+     [
+      "Mehul Patel",
+      25,
+      16,
+      4,
+      0,
+      1,
+      "c Jenish Sakhiya b Rathod Rushikesh"
+     ],
+     [
+      "Gunjan Bhavsar",
+      49,
+      30,
+      8,
+      0,
+      1,
+      "b Sumant Sukhanandee"
+     ],
+     [
+      "Ruchish Parikh",
+      3,
+      6,
+      0,
+      0,
+      1,
+      "c Rathod Rushikesh b Navdeep Vala"
+     ],
+     [
+      "Akshay Pandharpatte",
+      15,
+      19,
+      0,
+      0,
+      1,
+      "run out Kevin Ghadiya"
+     ],
+     [
+      "Ankit Vora",
+      22,
+      16,
+      3,
+      0,
+      1,
+      "c Sarvaiya Karan b Hemant S Patel"
+     ],
+     [
+      "Rajesh Satvara",
+      31,
+      18,
+      7,
+      0,
+      1,
+      "run out Rathod Rushikesh / Navdeep Vala"
+     ],
+     [
+      "Hardik Bhakhodiya Tcpl",
+      1,
+      2,
+      0,
+      0,
+      1,
+      "b Rathod Rushikesh"
+     ],
+     [
+      "Jha Shashwat",
+      0,
+      2,
+      0,
+      0,
+      1,
+      "b Rathod Rushikesh"
+     ],
+     [
+      "Dharmesh Chauhan",
+      14,
+      6,
+      2,
+      0,
+      0,
+      "not out"
+     ]
+    ],
+    "bowl": [
+     [
+      "Jenish Sakhiya",
+      "4",
+      36,
+      1,
+      7,
+      3,
+      0
+     ],
+     [
+      "Hemant S Patel",
+      "3",
+      34,
+      1,
+      6,
+      8,
+      0
+     ],
+     [
+      "Rathod Rushikesh",
+      "3",
+      28,
+      3,
+      9,
+      1,
+      2
+     ],
+     [
+      "Pratik Balochiya",
+      "3",
+      38,
+      0,
+      5,
+      2,
+      1
+     ],
+     [
+      "Navdeep Vala",
+      "2",
+      12,
+      1,
+      5,
+      2,
+      0
+     ],
+     [
+      "Sumant Sukhanandee",
+      "2",
+      14,
+      1,
+      5,
+      2,
+      0
+     ],
+     [
+      "Jemish Ruparel",
+      "3",
+      31,
+      0,
+      7,
+      2,
+      0
+     ]
+    ]
+   },
+   {
+    "team": "Power Hitters",
+    "score": "186/10 (20.0)",
+    "bat": [
+     [
+      "Rathod Rushikesh",
+      64,
+      22,
+      8,
+      4,
+      1,
+      "c Gunjan Bhavsar b Ankit Vora"
+     ],
+     [
+      "Navdeep Vala",
+      18,
+      12,
+      3,
+      0,
+      1,
+      "b Dharmesh Chauhan"
+     ],
+     [
+      "Hemant S Patel",
+      1,
+      4,
+      0,
+      0,
+      1,
+      "b Ankit Vora"
+     ],
+     [
+      "Pratik Balochiya",
+      0,
+      4,
+      0,
+      0,
+      1,
+      "c Gunjan Bhavsar b Ankit Vora"
+     ],
+     [
+      "Sumankumar Patel",
+      0,
+      1,
+      0,
+      0,
+      1,
+      "c Gunjan Bhavsar b Dharmesh Chauhan"
+     ],
+     [
+      "Jenish Sakhiya",
+      34,
+      30,
+      6,
+      0,
+      1,
+      "c Rakesh Vanand b Dharmesh Chauhan"
+     ],
+     [
+      "Sumant Sukhanandee",
+      9,
+      8,
+      1,
+      0,
+      0,
+      "retired hurt"
+     ],
+     [
+      "Jemish Ruparel",
+      9,
+      8,
+      2,
+      0,
+      1,
+      "c Bhoomit Patel b Devansh Bansal"
+     ],
+     [
+      "Madhav Jajal",
+      4,
+      8,
+      0,
+      0,
+      1,
+      "c Devansh Bansal b Deep Dharasandiya"
+     ],
+     [
+      "Shailesh Lakhani",
+      12,
+      8,
+      2,
+      0,
+      1,
+      "b Deep Dharasandiya"
+     ],
+     [
+      "Dharmvijay patel",
+      12,
+      9,
+      2,
+      0,
+      0,
+      "not out"
+     ],
+     [
+      "Kevin Ghadiya",
+      0,
+      1,
+      0,
+      0,
+      1,
+      "b Deep Dharasandiya"
+     ],
+     [
+      "Sarvaiya Karan",
+      5,
+      6,
+      0,
+      0,
+      0,
+      "not out"
+     ]
+    ],
+    "bowl": [
+     [
+      "Deep Dharasandiya",
+      "4",
+      40,
+      3,
+      11,
+      0,
+      1
+     ],
+     [
+      "Dushyant Gadhiya",
+      "3",
+      30,
+      0,
+      4,
+      0,
+      0
+     ],
+     [
+      "Devansh Bansal",
+      "4",
+      50,
+      1,
+      8,
+      3,
+      0
+     ],
+     [
+      "Ankit Vora",
+      "2",
+      3,
+      3,
+      9,
+      0,
+      0
+     ],
+     [
+      "Dharmesh Chauhan",
+      "4",
+      27,
+      3,
+      10,
+      1,
+      0
+     ],
+     [
+      "Akshay Pandharpatte",
+      "1",
+      12,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      "Bhoomit Patel",
+      "1",
+      9,
+      0,
+      4,
+      3,
+      0
+     ],
+     [
+      "Bhavesh Rathod",
+      "1",
+      11,
+      0,
+      2,
+      1,
+      0
+     ]
+    ]
+   }
+  ],
+  "id": "m2035860179"
  }
 ]
