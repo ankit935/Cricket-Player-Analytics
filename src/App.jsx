@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import Sidebar from "./components/Sidebar.jsx";
+import BattingOrder from "./components/BattingOrder.jsx";
 import Header from "./components/Header.jsx";
 import Leaders from "./components/Leaders.jsx";
-import PlayerDash from "./components/PlayerDash.jsx";
-import Squad from "./components/Squad.jsx";
-import Scorecards from "./components/Scorecards.jsx";
-import BattingOrder from "./components/BattingOrder.jsx";
 import Planner from "./components/Planner.jsx";
+import PlayerDash from "./components/PlayerDash.jsx";
+import Scorecards from "./components/Scorecards.jsx";
+import Sidebar from "./components/Sidebar.jsx";
+import Squad from "./components/Squad.jsx";
 import Upload from "./components/Upload.jsx";
 import { computeStats } from "./lib/stats";
 
@@ -48,6 +48,8 @@ export default function App() {
       .catch(() => {});
   }, []);
 
+
+  
   const matches = useMemo(() => {
     const seen = new Set();
     return [...repo, ...local]
