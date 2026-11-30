@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Chart from "./Chart";
-import { makeInc, matchImpact } from "../lib/stats";
+import { makeInc, matchImpact, nameKey } from "../lib/stats";
 
 const initials = (n) => n.split(" ").map((w) => w[0]).slice(0, 2).join("");
 
@@ -17,7 +17,7 @@ export default function PlayerDash({ stats, matches, team, cur, onPick }) {
       </div>
     );
 
-  const sorted = [...players].sort((a, b) => b.imp - a.imp);
+  const sorted = [...players].sort((a, b) => b.rate - a.rate);
   const name = byName[cur] ? cur : sorted[0].name;
   const p = byName[name];
 
@@ -26,7 +26,7 @@ export default function PlayerDash({ stats, matches, team, cur, onPick }) {
 
   const pts = [];
   per.forEach((o, k) => {
-    const x = o[name];
+    const x = o[nameKey(name)];
     if (x) {
       const all = Object.values(o);
       pts.push({ k: k + 1, p: x.imp, a: all.reduce((s, y) => s + y.imp, 0) / all.length });
@@ -35,7 +35,7 @@ export default function PlayerDash({ stats, matches, team, cur, onPick }) {
 
   const recent = [];
   matches.forEach((m, k) => {
-    const x = per[k][name];
+    const x = per[k][nameKey(name)];
     if (!x) return;
     const line = [
       x.bat ? `${x.r} (${x.b})` : "",
@@ -56,7 +56,8 @@ export default function PlayerDash({ stats, matches, team, cur, onPick }) {
   const stat = [
     [p.m, "Matches"], [p.r, "Total runs"], [p.w, "Wickets"],
     [p.hs, "Highest"], [p.b ? p.sr.toFixed(0) : "–", "Strike rate"], [p.bl ? p.eco.toFixed(1) : "–", "Economy"],
-    [p.fd, "Dismissals"], [`${p.f}/${p.s}`, "4s / 6s"], [p.imp.toFixed(0), "Impact"],
+    [p.fd, "Dismissals"], [`${p.f}/${p.s}`, "4s / 6s"], [p.rate.toFixed(0), "Rating"],
+    [p.bavg === null ? "–" : p.bavg.toFixed(1), "Bat avg"], [p.wavg === null ? "–" : p.wavg.toFixed(1), "Bowl avg"], [p.imp.toFixed(0), "Total impact"],
   ];
 
   return (
@@ -113,7 +114,7 @@ export default function PlayerDash({ stats, matches, team, cur, onPick }) {
               <div className="av">{initials(x.name)}</div>
               <div>
                 <b>{x.name}</b>
-                <small>{x.role} · Impact {x.imp.toFixed(0)}</small>
+                <small>{x.role} · Rating {x.rate.toFixed(0)}</small>
               </div>
             </div>
           ))}

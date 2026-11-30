@@ -8,7 +8,7 @@ import Scorecards from "./components/Scorecards.jsx";
 import Sidebar from "./components/Sidebar.jsx";
 import Squad from "./components/Squad.jsx";
 import Upload from "./components/Upload.jsx";
-import { computeStats } from "./lib/stats";
+import { computeStats } from "./lib/stats.js";
 
 const TITLES = {
   lead: "Leaderboards",
@@ -48,8 +48,6 @@ export default function App() {
       .catch(() => {});
   }, []);
 
-
-  
   const matches = useMemo(() => {
     const seen = new Set();
     return [...repo, ...local]
@@ -66,7 +64,7 @@ export default function App() {
   const stats = useMemo(() => computeStats(matches, sel), [matches, sel]);
 
   const auto = useMemo(
-    () => new Set([...stats.players].sort((a, b) => b.imp - a.imp).slice(0, 15).map((p) => p.name)),
+    () => new Set([...stats.players].sort((a, b) => b.rate - a.rate).slice(0, 15).map((p) => p.name)),
     [stats]
   );
   const squad = picked || auto;

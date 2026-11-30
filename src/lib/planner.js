@@ -1,10 +1,10 @@
 // Match planner: picks the best playing 15 for a team against a chosen opponent
 // using (1) the last 5 meetings with that opponent, (2) current form and (3) overall record.
-import { computeStats, makeInc, MY_RE } from "./stats.js";
+import { computeStats, makeInc, MY_RE, nameKey, teamWon } from "./stats.js";
 
 const FORM_N = 3;               // "current form" = last 3 matches a player appeared in
 const avg = (a) => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : 0);
-const norm = (s) => String(s || "").trim().toLowerCase();
+const norm = nameKey;
 
 export const isMine = (t) => MY_RE.test(String(t).trim());
 
@@ -38,7 +38,9 @@ function dismissals(h2h, battingSel) {
         if (!mm) return;
         const k = norm(mm[1]);
         const o = map[k] || (map[k] = { name: mm[1].trim(), b: {} });
-        o.b[x[0]] = (o.b[x[0]] || 0) + 1;
+        const bk = nameKey(x[0]);
+        o.b[bk] = o.b[bk] || { name: x[0], c: 0 };
+        o.b[bk].c++;
       });
     })
   );
@@ -128,7 +130,7 @@ function explain(row, oppLabel, dm) {
     parts.push(`vs ${oppLabel}: ${t}`);
   }
   const d = dm[norm(p.name)];
-  if (d) parts.push("has dismissed " + Object.entries(d.b).map(([n, c]) => n + (c > 1 ? " ×" + c : "")).join(", "));
+  if (d) parts.push("has dismissed " + Object.values(d.b).map((e) => e.name + (e.c > 1 ? " ×" + e.c : "")).join(", "));
   if (p.m < 2) parts.push(`⚠ only ${p.m} match`);
   return parts.join(" · ");
 }
@@ -181,12 +183,12 @@ export function planMatch(matches, opp, view, opts = {}) {
   const other = computeStats(h2h, otherSel);
   const threats = [...other.players].filter((p) => p.b > 0).sort((a, b) => b.r - a.r).slice(0, 3).map((p) => ({
     name: p.name, r: p.r, b: p.b, sr: p.sr, out: p.out,
-    by: Object.values(dm).filter((d) => d.b[p.name]).map((d) => `${d.name}${d.b[p.name] > 1 ? " ×" + d.b[p.name] : ""}`),
+    by: Object.values(dm).filter((d) => d.b[nameKey(p.name)]).map((d) => `${d.name}${d.b[nameKey(p.name)].c > 1 ? " ×" + d.b[nameKey(p.name)].c : ""}`),
   }));
 
   const meetings = h2h.map((m) => {
     const mine = m.innings.find((i) => isMine(i.team));
-    return { id: m.id, date: m.date, title: m.title, result: m.result, won: !!(mine && (m.result || "").includes(mine.team + " won")) };
+    return { id: m.id, date: m.date, title: m.title, result: m.result, won: !!(mine && teamWon(m, mine.team)) };
   });
   const wins = meetings.filter((x) => x.won).length;
 

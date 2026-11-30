@@ -2,7 +2,7 @@ export default function Leaders({ cats, onPick }) {
   return (
     <div className="g">
       {cats.map((c) => {
-        const top = c.top.slice(0, 5);
+        const top = c.top.slice(0, 9);
         const first = top[0];
         return (
           <div className="c" key={c.k}>
